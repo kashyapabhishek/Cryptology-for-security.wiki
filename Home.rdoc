@@ -18,7 +18,7 @@ The Cryptology has been divided into 5 different modules:
         **3. Cryptic messages**
         **4. Cryptic files**
         **5. Image transformation**
-**Administrator:**
+**Administrator:**<br>
 Administrator is a super user in the system. He will monitor all the users’ activities in the system. He has   privileges to do anything at any point of time. He is responsible for providing secure mechanism for the user of the system to send their confidential data in a secure way. (not visible)
 **User:** 
 User will register in to site and send his confidential data in a secured way by using Crypto log technology facility provided in the application.
