@@ -1,1 +1,1 @@
-&copy;Crypotology by kashyap
+<div style="text-aliment: center;">&copy; Crypotology by kashyap</div>
